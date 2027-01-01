@@ -1,0 +1,14 @@
+{
+ "multi-tenant-isolation": {
+  "label": "The habit, in code — illustrative",
+  "code": "// Tenant scope travels with the data path —\n// not remembered per query.\nconst db = scopedTo(tenantId);\n\nconst plots = await db.plots.find();\n// ↑ can only ever return this society’s plots\n\n// Permissions decided once, in the API:\ncan(user, \"payments:approve\", payment)\n// role (RBAC) + attributes (ABAC), one place"
+ },
+ "offline-first-pos": {
+  "label": "Sell first, sync later — illustrative",
+  "code": "// The queue never waits for the network.\nconst sale = completeLocally(cart);  // instant\nawait queue.push(sale);              // IndexedDB\n\nonReconnect(async () => {\n  for (const s of await queue.all())\n    await sync(s);                   // then clear\n});"
+ },
+ "lightweight-nextjs": {
+  "label": "The budget, in one screen",
+  "code": "fonts:          1 family (Manrope)\nlibraries:      0 — vanilla JS + CSS motion\nvideo / WebGL:  0\nscreens:        WebP, lazy below the fold\ncontent:        visible without JS\nreduced-motion: respected, always"
+ }
+}

@@ -1,0 +1,799 @@
+[
+ {
+  "id": "hsms",
+  "name": "HSMS",
+  "sector": "Housing-society SaaS",
+  "live": false,
+  "tags": [
+   "SaaS",
+   "Multi-tenant"
+  ],
+  "color": "#2E7CF6",
+  "tint": "#E4EEFF",
+  "type": "dashboard",
+  "img": "/images/4d4bfc3c8bda.webp",
+  "imgW": 1200,
+  "imgH": 791,
+  "imgAlt": "HSMS housing-society dashboard with payment charts and society statistics",
+  "shots": [
+   {
+    "src": "/images/a7f41774ee3f.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Project statistics — plots, payments and progress per society"
+   },
+   {
+    "src": "/images/753a867dfbb1.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Public site — finding plots in premier housing societies"
+   },
+   {
+    "src": "/images/84044178d9b6.webp",
+    "w": 959,
+    "h": 510,
+    "caption": "Society registration — onboarding a new tenant"
+   }
+  ],
+  "outcome": "Society management where role- and attribute-based permissions stay consistent across every module and every tenant.",
+  "stack": "Next.js · React · Node.js · Express · MongoDB",
+  "role": "Full-stack build — architecture, API, interface",
+  "status": "Multi-tenant platform",
+  "focus": "RBAC · ABAC · Tenant isolation",
+  "headline": "Access is the product.",
+  "summary": "HSMS runs housing societies as a multi-tenant platform. Each society is a tenant, and residents, managers and guards each see a different system. The hard problem was never the screens — it was deciding, in one place, who may see and do what.",
+  "problem": "A housing society is a small city: residents, management, security staff and administrators all work on the same records with very different rights. Run several societies on one platform and every query, screen and action must be scoped to the right tenant and the right role, every time. When access logic is scattered across screens, it drifts — and the platform quietly becomes unsafe.",
+  "decisions": [
+   [
+    "RBAC for roles, ABAC for attributes",
+    "Roles answer “what kind of user is this?”; attributes answer “which records are theirs?”. Combining both kept the rules expressive without a permission explosion."
+   ],
+   [
+    "Permissions decided in one place",
+    "Access checks live in the API layer, not in individual screens. The interface hides what you cannot use; the server refuses what you may not do."
+   ],
+   [
+    "Tenant scope on every query",
+    "Data access is tenant-scoped by construction, not by remembering a filter — so isolation does not depend on vigilance."
+   ]
+  ],
+  "outcomes": [
+   "A multi-tenant platform where each society operates independently on shared infrastructure.",
+   "Role- and attribute-based access enforced consistently across modules.",
+   "New modules join by declaring their policies — no full-system re-audit."
+  ],
+  "sectorKey": "saas",
+  "research": "The research started with roles, not screens: who exists inside a society — residents, managers, guards, administrators — and what each may see of the same record. Mapping those answers first showed the permission model had to combine roles with attributes, because “manager” alone never says which society, block or household a record belongs to.",
+  "strategy": "Model access once, enforce it in the API, and let every screen simply reflect the answer. Tenant scope became part of how data is accessed, not a filter each developer must remember — so safety is a property of the architecture, not of vigilance.",
+  "built": [
+   "Multi-tenant society onboarding & registration",
+   "Resident, manager, guard & admin roles",
+   "RBAC + ABAC permission engine in the API",
+   "Plots, payments & project statistics",
+   "Public site for finding plots",
+   "Tenant-scoped data access on every query"
+  ],
+  "challenges": [
+   [
+    "Permission drift",
+    "When checks live in screens, modules disagree. Moving every decision into the API layer made the rules auditable in one place."
+   ],
+   [
+    "Isolation without friction",
+    "Tenants had to be fully separated yet share one platform. Scoping by construction kept both true at once."
+   ]
+  ],
+  "arch": [
+   [
+    "Societies",
+    "each a tenant"
+   ],
+   [
+    "Access engine",
+    "RBAC + ABAC"
+   ],
+   [
+    "API layer",
+    "Next.js · Express"
+   ],
+   [
+    "Data",
+    "MongoDB, tenant-scoped"
+   ]
+  ],
+  "facts": [
+   [
+    4,
+    "user roles",
+    "",
+    "residents · managers · guards · admins"
+   ],
+   [
+    2,
+    "access models",
+    "",
+    "RBAC + ABAC, decided in one place"
+   ],
+   [
+    6,
+    "modules shipped",
+    "",
+    "onboarding to project statistics"
+   ],
+   [
+    1,
+    "platform",
+    "",
+    "many societies, each fully isolated"
+   ]
+  ]
+ },
+ {
+  "id": "quikpos",
+  "name": "QuikPOS",
+  "sector": "Point of sale",
+  "live": true,
+  "tags": [
+   "Retail",
+   "Live product"
+  ],
+  "color": "#00A651",
+  "tint": "#E1F6EA",
+  "type": "pos",
+  "img": "/images/818db17d03d8.webp",
+  "imgW": 1200,
+  "imgH": 791,
+  "imgAlt": "QuikPOS point-of-sale checkout with product grid, cart and cash drawer",
+  "shots": [
+   {
+    "src": "/images/acb988745b0d.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Reports and sales analytics for the shop owner"
+   },
+   {
+    "src": "/images/e7e2aab4e3c9.webp",
+    "w": 959,
+    "h": 599,
+    "caption": "Customers and Udhaar balances, tracked per account"
+   },
+   {
+    "src": "/images/8599956f3b76.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Public site — built by retailers, for retailers"
+   }
+  ],
+  "outcome": "A live multi-tenant till that keeps selling offline, speaks Urdu and English, and issues FBR-compliant invoices.",
+  "stack": "React 19 · Vite · Firebase · Zustand · Tailwind CSS",
+  "role": "Full-stack build — product, interface, sync",
+  "status": "Live product",
+  "focus": "Offline-first · Urdu/English RTL · FBR invoicing",
+  "headline": "The till that keeps selling.",
+  "summary": "QuikPOS is a live, multi-tenant point of sale for retail counters where the internet is a suggestion, not a guarantee. It sells offline, syncs when the connection returns, works in Urdu and English with full RTL, and produces FBR-compliant invoices — at the speed of a queue.",
+  "problem": "At a retail counter, every second of latency is a customer watching. Connections drop, power flickers, and the shop still has to sell. Pakistani retailers also need FBR-compliant invoicing, and staff who may work faster in Urdu than in English.",
+  "decisions": [
+   [
+    "Offline-first by design",
+    "Sales complete locally and sync when the connection returns, so a dropped connection never stops the queue."
+   ],
+   [
+    "Urdu and English, true RTL",
+    "The whole interface mirrors properly for Urdu — not translated labels pasted onto a left-to-right layout."
+   ],
+   [
+    "FBR invoicing built in",
+    "Tax-compliant invoices are part of the sale flow itself, not an export someone remembers at month-end."
+   ]
+  ],
+  "outcomes": [
+   "A live POS used at real counters, across multiple tenant businesses.",
+   "Selling continues through connection drops, with sync on reconnect.",
+   "Bilingual staff work in the language they are fastest in."
+  ],
+  "sectorKey": "commerce",
+  "research": "Retail counters were the research: queues, dropped connections, staff switching between Urdu and English mid-sale, and Udhaar (credit) tracked in notebooks. The product had to match how shops already work — including FBR invoicing — instead of asking shops to change for the software.",
+  "strategy": "Offline-first, bilingual by construction, compliant by default. A sale must complete locally in the language the cashier is fastest in, produce a compliant invoice, and sync when the connection returns — in that order, every time.",
+  "built": [
+   "Offline-first checkout with sync on reconnect",
+   "Urdu/English interface with true RTL",
+   "FBR-compliant invoicing in the sale flow",
+   "Customers & Udhaar balances per account",
+   "Reports & sales analytics for owners",
+   "Multi-tenant businesses on one product"
+  ],
+  "challenges": [
+   [
+    "Selling through outages",
+    "The till could never wait on the network. Local-first sales with later sync removed the connection from the critical path."
+   ],
+   [
+    "True RTL, not translation",
+    "Mirroring the whole interface for Urdu — layout, flow and reading order — took design discipline, not a language file."
+   ]
+  ],
+  "arch": [
+   [
+    "Counter",
+    "React 19 · Vite"
+   ],
+   [
+    "Local store",
+    "offline-first sales"
+   ],
+   [
+    "Sync",
+    "on reconnect"
+   ],
+   [
+    "Cloud",
+    "Firebase · multi-tenant"
+   ]
+  ],
+  "facts": [
+   [
+    1700,
+    "translation keys",
+    "+",
+    "Urdu/English with true RTL"
+   ],
+   [
+    146,
+    "components",
+    "",
+    "counter-speed retail coverage"
+   ],
+   [
+    12,
+    "state stores",
+    "",
+    "Zustand modular client state"
+   ],
+   [
+    7,
+    "payment methods",
+    "",
+    "cash · JazzCash · Easypaisa · Raast · card · bank · Udhaar"
+   ]
+  ]
+ },
+ {
+  "id": "apex",
+  "name": "Apex Platinum",
+  "sector": "Fintech platform",
+  "live": false,
+  "tags": [
+   "Fintech",
+   "Next.js 16"
+  ],
+  "color": "#6D28D9",
+  "tint": "#EFE9FD",
+  "type": "chart",
+  "img": "/images/b65e6e29a3ba.webp",
+  "pos": "left top",
+  "imgW": 1199,
+  "imgH": 527,
+  "imgAlt": "Apex Platinum fintech platform — connecting payments (simulated demo data)",
+  "shots": [
+   {
+    "src": "/images/c1f0b7a54d84.webp",
+    "w": 960,
+    "h": 440,
+    "caption": "Real-time settlement feed (simulated demo data)"
+   },
+   {
+    "src": "/images/70354955724b.webp",
+    "w": 960,
+    "h": 435,
+    "caption": "Layered capital architecture section"
+   },
+   {
+    "src": "/images/278fb4e6c80e.webp",
+    "w": 901,
+    "h": 599,
+    "caption": "Pricing plans — Business, Business Plus and Exclusive"
+   }
+  ],
+  "outcome": "A fintech platform where the type system carries the rules money cannot afford to leave to convention.",
+  "stack": "Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Three.js",
+  "role": "Full-stack build — architecture & interface",
+  "status": "Platform build · Simulated demo data",
+  "focus": "Typed domain model · Dashboard architecture",
+  "headline": "Rules the compiler enforces.",
+  "summary": "Apex Platinum is a fintech platform on Next.js 16, React 19 and TypeScript, where the domain model is typed strictly enough that whole categories of financial error cannot be represented — let alone shipped. The figures in the product are simulated demonstration data; the engineering is the real subject.",
+  "problem": "In fintech, “we’ll be careful” is not a strategy. Invalid states — a balance in the wrong currency, a transaction without an account, a status that cannot exist — must be impossible to express, not merely checked for after the fact.",
+  "decisions": [
+   [
+    "A strictly typed domain model",
+    "Money, accounts and states are modelled so invalid combinations fail at compile time, before any user sees them."
+   ],
+   [
+    "Dashboards built from the model",
+    "Screens render the domain, not ad-hoc shapes — so the interface and the rules can never quietly disagree."
+   ],
+   [
+    "Latest platform, deliberately",
+    "Next.js 16 and React 19 keep the foundation current, with TypeScript end to end."
+   ]
+  ],
+  "outcomes": [
+   "A fintech dashboard platform with a compiler-enforced domain model.",
+   "Whole classes of financial-state errors removed by construction.",
+   "Demonstration figures are simulated and labelled as such."
+  ],
+  "sectorKey": "fintech",
+  "research": "The research question was where financial errors are born: usually in representable-but-invalid states — a balance without a currency, a status that cannot exist. Studying those failure shapes pointed to the type system as the first line of defence, before any runtime check.",
+  "strategy": "Make invalid states unrepresentable. Model money, accounts and states strictly in TypeScript, render dashboards from that same model, and keep the platform current (Next.js 16, React 19) so the foundation never becomes the risk. Demonstration figures stay simulated and labelled.",
+  "built": [
+   "Strictly typed money & account domain model",
+   "Dashboard architecture rendered from the model",
+   "Real-time settlement feed (simulated data)",
+   "Pricing plans & capital architecture pages",
+   "Next.js 16 · React 19 · TypeScript end to end",
+   "Simulated figures labelled as such, everywhere"
+  ],
+  "challenges": [
+   [
+    "Honesty in a demo",
+    "A fintech interface with invented-looking numbers misleads. Every figure is simulated demonstration data and labelled that way."
+   ],
+   [
+    "Strictness without friction",
+    "Types strict enough to catch errors can slow building. The model was kept expressive so safety stayed the easy path."
+   ]
+  ],
+  "arch": [
+   [
+    "Domain model",
+    "typed money & states"
+   ],
+   [
+    "Compiler",
+    "invalid = unrepresentable"
+   ],
+   [
+    "Dashboards",
+    "rendered from the model"
+   ],
+   [
+    "Platform",
+    "Next.js 16 · React 19"
+   ]
+  ],
+  "facts": [
+   [
+    14,
+    "routes",
+    "+",
+    "marketing + simulated dashboard"
+   ],
+   [
+    7,
+    "solution pages",
+    "",
+    "payments to crypto"
+   ],
+   [
+    4,
+    "pricing tiers",
+    "",
+    "Business to Individual"
+   ],
+   [
+    3,
+    "login flow",
+    "-step",
+    "MFA simulation — figures simulated, labelled"
+   ]
+  ]
+ },
+ {
+  "id": "surgicore",
+  "name": "SurgiCore Pro",
+  "sector": "Healthcare · Surgical ops",
+  "live": false,
+  "tags": [
+   "Healthcare",
+   "Scheduling"
+  ],
+  "color": "#0F766E",
+  "tint": "#DFF5F1",
+  "type": "calendar",
+  "img": "/images/62a4d0806deb.webp",
+  "imgW": 1200,
+  "imgH": 791,
+  "imgAlt": "SurgiCore Pro surgical analytics dashboard with case volume and outcome charts",
+  "shots": [
+   {
+    "src": "/images/0c29fef8716d.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Billing and revenue across surgical services"
+   },
+   {
+    "src": "/images/d5718a83f668.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Complete surgical management suite — operating-room management"
+   },
+   {
+    "src": "/images/da7dac5e1342.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "SurgiCore Pro blog — optimising OR utilisation"
+   }
+  ],
+  "outcome": "Operating-room scheduling and dashboards designed around the one resource a clinic cannot double-book: time.",
+  "stack": "React 18 · TypeScript · Vite · Tailwind CSS · shadcn/ui",
+  "role": "Full-stack build — scheduling logic & dashboards",
+  "status": "Healthcare platform",
+  "focus": "OR scheduling · Clinical dashboards",
+  "headline": "Time you cannot double-book.",
+  "summary": "SurgiCore Pro is a healthcare platform for surgical operations: operating-room scheduling and the dashboards around it. Its central problem is unforgiving — an operating room, a surgeon and a patient must coincide exactly once, and the software must make collisions impossible to miss.",
+  "problem": "Surgical scheduling is a constraint puzzle with people inside it. Rooms, surgeons, anaesthetists and patients all have to align, and a double-booking is not a minor bug — it is a cancelled operation. The interface has to make the state of the day obvious at a glance.",
+  "decisions": [
+   [
+    "Collisions impossible to miss",
+    "Conflicts surface immediately in the schedule view, not in a report someone reads later."
+   ],
+   [
+    "One clear view of the day",
+    "Rooms and time are the organising idea of the dashboard, matching how theatre teams actually think."
+   ],
+   [
+    "Typed scheduling logic",
+    "TypeScript models the scheduling rules so invalid bookings are hard to represent."
+   ]
+  ],
+  "outcomes": [
+   "Operating-room scheduling with conflict visibility built in.",
+   "Clinical dashboards organised around rooms and time.",
+   "A calmer, clearer picture of the surgical day."
+  ],
+  "sectorKey": "health",
+  "research": "Theatre teams think in rooms and time, so the research followed that mental model: how a surgical day is planned, where double-bookings hide, and what must be obvious at a glance when a list changes mid-day.",
+  "strategy": "Organise everything around rooms and time, surface conflicts immediately in the schedule itself, and type the scheduling rules so invalid bookings are hard to represent. Calm clarity over feature density.",
+  "built": [
+   "Operating-room scheduling with conflict visibility",
+   "Surgical analytics & case-volume dashboards",
+   "Billing & revenue across surgical services",
+   "OR management suite views",
+   "Typed scheduling logic in TypeScript",
+   "Blog surface for OR-utilisation guidance"
+  ],
+  "challenges": [
+   [
+    "Collisions must shout",
+    "A double-booking found in a report is a cancelled operation. Conflicts surface in the schedule view, immediately."
+   ],
+   [
+    "One view of the day",
+    "Rooms × time had to stay readable under pressure — density was traded for glanceability, deliberately."
+   ]
+  ],
+  "arch": [
+   [
+    "Schedule",
+    "rooms × time"
+   ],
+   [
+    "Rules",
+    "typed constraints"
+   ],
+   [
+    "Dashboards",
+    "cases · billing"
+   ],
+   [
+    "Stack",
+    "React · TypeScript"
+   ]
+  ],
+  "facts": [
+   [
+    17,
+    "routes",
+    "+",
+    "nested layouts"
+   ],
+   [
+    50,
+    "components",
+    "+",
+    "reusable, enterprise styling"
+   ],
+   [
+    8,
+    "dashboard modules",
+    "",
+    "complete surgical operations"
+   ],
+   [
+    9,
+    "public pages",
+    "",
+    "conversion-focused funnel"
+   ]
+  ]
+ },
+ {
+  "id": "vitalis",
+  "name": "Vitalis Health",
+  "sector": "Healthcare · Site + Admin",
+  "live": false,
+  "tags": [
+   "Healthcare",
+   "Site + Dashboard"
+  ],
+  "color": "#0284C7",
+  "tint": "#E2F2FC",
+  "type": "site",
+  "img": "/images/a123afd8c32e.webp",
+  "imgW": 964,
+  "imgH": 640,
+  "imgAlt": "Vitalis Health public website — exceptional care, extraordinary outcomes",
+  "shots": [
+   {
+    "src": "/images/501650b8bb95.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Admin dashboard — staff management"
+   },
+   {
+    "src": "/images/e7844fba1a85.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Admin dashboard — billing and invoices"
+   },
+   {
+    "src": "/images/01ebd82ebeff.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Public site — medical services"
+   }
+  ],
+  "outcome": "A public healthcare site paired with the admin dashboard that keeps its content and operations current.",
+  "stack": "React 18 · TypeScript · Vite · Tailwind CSS · shadcn/ui",
+  "role": "Full-stack build — site & admin",
+  "status": "Site + dashboard",
+  "focus": "Public site · Content operations",
+  "headline": "A front door, and the office behind it.",
+  "summary": "Vitalis Health pairs a public healthcare website with the admin dashboard that runs it. Patients see a calm, trustworthy front door; the team behind it manages content and operations without touching code.",
+  "problem": "Healthcare sites fail in two directions: a beautiful public page the team cannot update, or an admin tool patients never see. Vitalis needed both halves designed as one product — trust on the outside, control on the inside.",
+  "decisions": [
+   [
+    "Two audiences, one system",
+    "The public site and the admin dashboard share one data model, so what the team edits is exactly what patients see."
+   ],
+   [
+    "Content without code",
+    "Routine updates happen in the dashboard, not in a deploy — the site stays current."
+   ],
+   [
+    "Calm, clear patient experience",
+    "Plain language and obvious next steps, because healthcare visitors are rarely browsing for fun."
+   ]
+  ],
+  "outcomes": [
+   "A public healthcare site the team can keep current themselves.",
+   "An admin dashboard for content and day-to-day operations.",
+   "One consistent source of truth across both halves."
+  ],
+  "sectorKey": "health",
+  "research": "Two audiences were researched as one product: patients who need calm, plain next steps, and the team who must keep services, staff and billing current without a developer in the loop.",
+  "strategy": "One data model behind both halves. What the team edits in the admin is exactly what patients see on the public site — trust on the outside, control on the inside, no drift between them.",
+  "built": [
+   "Public healthcare website",
+   "Admin dashboard — staff management",
+   "Admin dashboard — billing & invoices",
+   "Medical services content, team-editable",
+   "One shared data model, site + admin",
+   "Plain-language patient experience"
+  ],
+  "challenges": [
+   [
+    "Fresh without deploys",
+    "Content that needs a developer goes stale. Routine updates moved into the dashboard, not the codebase."
+   ],
+   [
+    "Trust at first glance",
+    "Healthcare visitors are rarely browsing for fun — clarity and obvious next steps carried the design."
+   ]
+  ],
+  "arch": [
+   [
+    "Patients",
+    "public site"
+   ],
+   [
+    "Team",
+    "admin dashboard"
+   ],
+   [
+    "Shared model",
+    "one source of truth"
+   ],
+   [
+    "Stack",
+    "React · TypeScript"
+   ]
+  ],
+  "compare": {
+   "a": [
+    "/images/a123afd8c32e.webp",
+    "What patients see — the public site"
+   ],
+   "b": [
+    "/images/501650b8bb95.webp",
+    "What the team runs — the admin dashboard"
+   ],
+   "note": "Drag the handle: the calm front door and the office behind it are one system."
+  },
+  "facts": [
+   [
+    7,
+    "public pages",
+    "",
+    "for patients"
+   ],
+   [
+    6,
+    "admin modules",
+    "",
+    "full CRUD operations"
+   ],
+   [
+    3,
+    "staff roles",
+    "",
+    "Admin · Manager · Customer"
+   ],
+   [
+    2,
+    "interfaces",
+    "",
+    "one shared data model"
+   ]
+  ]
+ },
+ {
+  "id": "naaz",
+  "name": "Naaz Wears",
+  "sector": "E-commerce · Fashion",
+  "live": true,
+  "tags": [
+   "E-commerce",
+   "Live store"
+  ],
+  "color": "#DB2777",
+  "tint": "#FCE7F1",
+  "type": "store",
+  "img": "/images/95715514a17d.webp",
+  "imgW": 1200,
+  "imgH": 791,
+  "imgAlt": "Naaz Wears live store checkout with shipping address and order summary",
+  "shots": [
+   {
+    "src": "/images/8daab7985c66.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Customer profile and orders"
+   },
+   {
+    "src": "/images/d832a0d3299d.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Admin — categories and subcategories"
+   },
+   {
+    "src": "/images/e7bfed9c251f.webp",
+    "w": 960,
+    "h": 633,
+    "caption": "Admin — homepage editor"
+   }
+  ],
+  "outcome": "A live fashion storefront on Next.js 15 and Convex, with real-time data under a calm shopping experience.",
+  "stack": "Next.js 15 · React 19 · Convex · Tailwind CSS · Cloudinary",
+  "role": "Full-stack build — storefront & data",
+  "status": "Live store",
+  "focus": "Real-time catalogue · Storefront performance",
+  "headline": "A store that stays current.",
+  "summary": "Naaz Wears is a live fashion e-commerce storefront on Next.js 15, React 19 and Convex. Real-time data keeps the catalogue and availability honest, while the shopping experience stays calm and fast.",
+  "problem": "A fashion store lives or dies on freshness: new pieces, sizes selling out, prices changing. If the catalogue lags behind reality, customers order what no longer exists. The storefront had to be live data underneath and effortless on the surface.",
+  "decisions": [
+   [
+    "Real-time catalogue with Convex",
+    "Availability and catalogue changes reach shoppers immediately — no stale pages, no phantom stock."
+   ],
+   [
+    "Next.js 15 storefront",
+    "Fast first paint and smooth navigation, because every extra second costs sales."
+   ],
+   [
+    "Calm shopping experience",
+    "Clear product presentation and an unhurried checkout flow that matches the brand."
+   ]
+  ],
+  "outcomes": [
+   "A live fashion store serving real customers.",
+   "Catalogue and availability that stay honest in real time.",
+   "A fast, calm storefront on a modern stack."
+  ],
+  "sectorKey": "commerce",
+  "research": "Fashion retail research is about freshness: new pieces, sizes selling out, prices changing. The failure mode to design against was a catalogue lagging behind reality — customers ordering what no longer exists.",
+  "strategy": "Real-time data underneath, calm shopping on the surface. Convex keeps catalogue and availability honest the moment they change; Next.js 15 keeps first paint fast and navigation smooth, because every extra second costs sales.",
+  "built": [
+   "Live storefront with real-time catalogue",
+   "Checkout with shipping & order summary",
+   "Customer profile & orders",
+   "Admin — categories & subcategories",
+   "Admin — homepage editor",
+   "Next.js 15 · React 19 · Convex"
+  ],
+  "challenges": [
+   [
+    "No phantom stock",
+    "Availability had to reach shoppers immediately. Real-time data removed the stale-page problem by construction."
+   ],
+   [
+    "Fast and calm",
+    "Speed work and a gentle brand experience pull opposite ways; both were treated as requirements, not trade-offs."
+   ]
+  ],
+  "arch": [
+   [
+    "Shoppers",
+    "Next.js 15 storefront"
+   ],
+   [
+    "Real-time data",
+    "Convex catalogue"
+   ],
+   [
+    "Admin",
+    "products · homepage"
+   ],
+   [
+    "Orders",
+    "accounts · checkout"
+   ]
+  ],
+  "compare": {
+   "a": [
+    "/images/95715514a17d.webp",
+    "What shoppers see — live checkout"
+   ],
+   "b": [
+    "/images/e7bfed9c251f.webp",
+    "What the team runs — homepage editor"
+   ],
+   "note": "Drag the handle: the live storefront and the admin behind it, same real-time data."
+  },
+  "facts": [
+   [
+    11,
+    "admin sections",
+    "",
+    "daily store management"
+   ],
+   [
+    3,
+    "checkout",
+    "-step",
+    "contact · shipping · payment"
+   ],
+   [
+    5,
+    "order tracking",
+    "-stage",
+    "confirmed to delivered"
+   ],
+   [
+    12,
+    "real screens",
+    "",
+    "shown in the live case study"
+   ]
+  ]
+ }
+]

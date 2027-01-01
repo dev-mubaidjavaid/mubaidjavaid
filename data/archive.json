@@ -1,0 +1,532 @@
+[
+ {
+  "name": "Primate Props",
+  "cat": "markets",
+  "catLabel": "Markets & prop trading",
+  "desc": "Prop trading firm site for funded evaluations, challenges, and account onboarding.",
+  "url": "https://primate-props.com/",
+  "img": "/images/0a5f020a14ef.webp",
+  "domain": "primate-props.com",
+  "alt": "Primate Props funded trading hero"
+ },
+ {
+  "name": "Prop Capitals",
+  "cat": "markets",
+  "catLabel": "Markets & prop trading",
+  "desc": "Prop firm marketing site covering challenges, rules, and funded-account conversion.",
+  "url": "https://prop-capitals-com.vercel.app/",
+  "img": "/images/fa48faf55d6b.webp",
+  "domain": "prop-capitals-com.vercel.app",
+  "alt": "Prop Capitals landing page"
+ },
+ {
+  "name": "Elite Fusion Trading",
+  "cat": "markets",
+  "catLabel": "Markets & prop trading",
+  "desc": "Multi-market trading platform site with live prices, instruments, and account entry.",
+  "url": "https://www.elitefusiontrading.com/",
+  "img": "/images/d401ed7a131a.webp",
+  "domain": "elitefusiontrading.com",
+  "alt": "Elite Fusion Trading platform hero"
+ },
+ {
+  "name": "Elite Fusion Agent",
+  "cat": "markets",
+  "catLabel": "Markets & prop trading",
+  "desc": "Agent-facing surface for the Elite Fusion trading product line.",
+  "url": "https://agent.elitefusiontrading.com/",
+  "img": "/images/8f7f8d893d16.webp",
+  "domain": "agent.elitefusiontrading.com",
+  "alt": "Elite Fusion agent portal"
+ },
+ {
+  "name": "Forex Knights",
+  "cat": "markets",
+  "catLabel": "Markets & prop trading",
+  "desc": "Prop trading challenge site for evaluation, performance tracking, and rewards.",
+  "url": "https://forex-knights.vercel.app/",
+  "img": "/images/7eda90fac208.webp",
+  "domain": "forex-knights.vercel.app",
+  "alt": "Forex Knights prop trading hero"
+ },
+ {
+  "name": "CoreX Giveaways",
+  "cat": "markets",
+  "catLabel": "Markets & prop trading",
+  "desc": "Trading community site for education, peer support, and monthly evaluation giveaways.",
+  "url": "https://corex-giveaways.vercel.app/",
+  "img": "/images/54a36ede3288.webp",
+  "domain": "corex-giveaways.vercel.app",
+  "alt": "CoreX Giveaways community landing"
+ },
+ {
+  "name": "Capital X Academy",
+  "cat": "markets",
+  "catLabel": "Markets & prop trading",
+  "desc": "Wealth-education product covering cashflow, credit, real estate, and systematic markets.",
+  "url": "https://www.capitalxacademy.com/",
+  "img": "/images/66d9f57d439c.webp",
+  "domain": "capitalxacademy.com",
+  "alt": "Capital X Academy wealth skills hero"
+ },
+ {
+  "name": "Apex Academia",
+  "cat": "markets",
+  "catLabel": "Markets & prop trading",
+  "desc": "Academy marketing site for structured learning and program conversion.",
+  "url": "https://apex-academia-five.vercel.app/",
+  "img": "/images/e94fb4fc8937.webp",
+  "domain": "apex-academia-five.vercel.app",
+  "alt": "Apex Academia landing page"
+ },
+ {
+  "name": "Platinum Edge",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Premium banking, crypto, and payment-gateway marketing platform.",
+  "url": "https://platinum-edge.vercel.app/",
+  "img": "/images/40f08d4be92f.webp",
+  "domain": "platinum-edge.vercel.app",
+  "alt": "Platinum Edge banking and payments hero"
+ },
+ {
+  "name": "NovixPay",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Crypto payment gateway for cards, wallets, and cross-border merchant settlement.",
+  "url": "https://novixpay.com/",
+  "img": "/images/096c0883cc90.webp",
+  "domain": "novixpay.com",
+  "alt": "NovixPay payment gateway homepage"
+ },
+ {
+  "name": "NovaPay",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Borderless payments product site for smart finance and multi-rail checkout.",
+  "url": "https://novapay-rho.vercel.app/",
+  "img": "/images/fc0a5f4f394a.webp",
+  "domain": "novapay-rho.vercel.app",
+  "alt": "NovaPay borderless payments hero"
+ },
+ {
+  "name": "NexaPay",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Unified financial intelligence hub — one dashboard for payment operations.",
+  "url": "https://nexa-pay-ashen.vercel.app/",
+  "img": "/images/9199cb27555e.webp",
+  "domain": "nexa-pay-ashen.vercel.app",
+  "alt": "NexaPay financial intelligence hub"
+ },
+ {
+  "name": "LumoPay",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Consumer fintech surface for payments, cards, bills, and savings dashboards.",
+  "url": "https://lumo-pay.vercel.app/",
+  "img": "/images/66e68e674f2d.webp",
+  "domain": "lumo-pay.vercel.app",
+  "alt": "LumoPay smart money product hero"
+ },
+ {
+  "name": "Nishimatsu Financial",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Institutional trading infrastructure for FX, commodities, equities, and digital assets.",
+  "url": "https://nishimatsu-financial-gilt.vercel.app/",
+  "img": "/images/37a7fdad50c9.webp",
+  "domain": "nishimatsu-financial-gilt.vercel.app",
+  "alt": "Nishimatsu Financial trading platform"
+ },
+ {
+  "name": "HANAGEORAE",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Korean multi-asset trading brand built on the Nishimatsu financial product line.",
+  "url": "https://nishimatsu-financial.vercel.app/",
+  "img": "/images/8f9f2845ade4.webp",
+  "domain": "nishimatsu-financial.vercel.app",
+  "alt": "HANAGEORAE global multi-asset trading hero"
+ },
+ {
+  "name": "BitVault",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Secure crypto wallet and vault for custody, transfers, and asset management.",
+  "url": "https://bit-vault-xi.vercel.app/",
+  "img": "/images/f1f383b92fe0.webp",
+  "domain": "bit-vault-xi.vercel.app",
+  "alt": "BitVault crypto wallet homepage"
+ },
+ {
+  "name": "Quantum Ledger",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Smart-wallet product site for secured digital-asset management.",
+  "url": "https://quantum-ledger-wheat.vercel.app/",
+  "img": "/images/7ed072d61d43.webp",
+  "domain": "quantum-ledger-wheat.vercel.app",
+  "alt": "Quantum Ledger smart wallet hero"
+ },
+ {
+  "name": "FairTrade Digital",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Escrow platform for protected digital-work payments between buyers and sellers.",
+  "url": "https://fairtrade-digital.vercel.app/",
+  "img": "/images/4ae043a77bcc.webp",
+  "domain": "fairtrade-digital.vercel.app",
+  "alt": "FairTrade Digital escrow landing"
+ },
+ {
+  "name": "Trust Refunds",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Fund-recovery product with case intake, evaluation, and client-support flows.",
+  "url": "https://trusted-refunds.vercel.app/",
+  "img": "/images/37ff23ced7b0.webp",
+  "domain": "trusted-refunds.vercel.app",
+  "alt": "Trust Refunds fund recovery hero"
+ },
+ {
+  "name": "LuxKGate",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Payment-gateway marketing site for merchant onboarding and processing.",
+  "url": "https://www.luxkgate.com/",
+  "img": "/images/140d7eeb454f.webp",
+  "domain": "luxkgate.com",
+  "alt": "LuxKGate payment gateway homepage"
+ },
+ {
+  "name": "re:member",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Nordic investment-credit product in partnership with Nordic Tr.",
+  "url": "https://rememberloan.vercel.app/",
+  "img": "/images/361dc36f1742.webp",
+  "domain": "rememberloan.vercel.app",
+  "alt": "re:member investment credit landing"
+ },
+ {
+  "name": "CoxiLink",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Digital voucher and prepaid-card catalog with instant delivery across markets.",
+  "url": "https://coxi-link.vercel.app/",
+  "img": "/images/bd23acbc5eb0.webp",
+  "domain": "coxi-link.vercel.app",
+  "alt": "CoxiLink prepaid voucher platform"
+ },
+ {
+  "name": "Nexus Capital",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Private crypto-banking portal for custody, fiat rails, and cross-border settlement.",
+  "url": "https://nexus-capital-olive.vercel.app/",
+  "img": "/images/0dc62d336dd2.webp",
+  "domain": "nexus-capital-olive.vercel.app",
+  "alt": "Nexus Capital private crypto banking"
+ },
+ {
+  "name": "QuantumByte",
+  "cat": "fintech",
+  "catLabel": "Fintech & payments",
+  "desc": "Fintech software studio site for payment companies and high-risk operators.",
+  "url": "https://www.q-bsolutions.com/",
+  "img": "/images/15a624f600b4.webp",
+  "domain": "q-bsolutions.com",
+  "alt": "QuantumByte fintech software development"
+ },
+ {
+  "name": "SurgiCore Pro",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Enterprise surgical operations platform — OR scheduling, cases, billing, and analytics.",
+  "url": "https://surgi-core.vercel.app/",
+  "img": "/images/afea29e1fa55.webp",
+  "domain": "surgi-core.vercel.app",
+  "alt": "SurgiCore Pro surgical management hero"
+ },
+ {
+  "name": "Vitalis Health",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Healthcare website plus admin operations for appointments, billing, and staff.",
+  "url": "https://vitalis-health-green.vercel.app/",
+  "img": "/images/8033019af3c7.webp",
+  "domain": "vitalis-health-green.vercel.app",
+  "alt": "Vitalis Health care platform hero"
+ },
+ {
+  "name": "VitalSign",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Remote patient symptom tracker with real-time health monitoring analytics.",
+  "url": "https://vitalsign-beige.vercel.app/",
+  "img": "/images/189b9bce6c71.webp",
+  "domain": "vitalsign-beige.vercel.app",
+  "alt": "VitalSign remote patient tracker"
+ },
+ {
+  "name": "Vital Monitor",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Patient monitoring product surface for symptom tracking and clinical visibility.",
+  "url": "https://vital-monitor-pi.vercel.app/",
+  "img": "/images/ceba315c97f9.webp",
+  "domain": "vital-monitor-pi.vercel.app",
+  "alt": "Vital Monitor patient tracking dashboard"
+ },
+ {
+  "name": "MedRemind",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Medication scheduler with dose tracking, alerts, and adherence reporting.",
+  "url": "https://med-remind-jade.vercel.app/",
+  "img": "/images/1d9362327893.webp",
+  "domain": "med-remind-jade.vercel.app",
+  "alt": "MedRemind medication scheduler"
+ },
+ {
+  "name": "MedixPro",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Multi-clinic care platform for coordinated operations across healthcare groups.",
+  "url": "https://medix-pro-ten.vercel.app/",
+  "img": "/images/cc28e18fffde.webp",
+  "domain": "medix-pro-ten.vercel.app",
+  "alt": "MedixPro multi-clinic platform"
+ },
+ {
+  "name": "LabTrack",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Diagnostic lab platform with test tracking, analytics, and multi-role dashboards.",
+  "url": "https://lab-track-eta.vercel.app/",
+  "img": "/images/cb9914180092.webp",
+  "domain": "lab-track-eta.vercel.app",
+  "alt": "LabTrack diagnostics platform"
+ },
+ {
+  "name": "CareLink",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Healthcare communication platform for teams and patients, with compliance-first UX.",
+  "url": "https://carelink-delta-pink.vercel.app/",
+  "img": "/images/e51fef10f955.webp",
+  "domain": "carelink-delta-pink.vercel.app",
+  "alt": "CareLink healthcare communication platform"
+ },
+ {
+  "name": "BabyVax",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Pediatric vaccine tracker with due-date alerts and printable vaccine cards.",
+  "url": "https://baby-vax.vercel.app/",
+  "img": "/images/ed2a9b6d8d13.webp",
+  "domain": "baby-vax.vercel.app",
+  "alt": "BabyVax pediatric vaccine tracker"
+ },
+ {
+  "name": "MindWeave Clinic",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Behavioral-health clinic platform for mental wellness operations and patient care.",
+  "url": "https://mind-weave-clinic-nine.vercel.app/",
+  "img": "/images/866f1645061b.webp",
+  "domain": "mind-weave-clinic-nine.vercel.app",
+  "alt": "MindWeave Clinic mental wellness hero"
+ },
+ {
+  "name": "RehabFlow",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Home-care rehab SaaS for physical therapy progress, patients, and recovery plans.",
+  "url": "https://rehab-flow-neon.vercel.app/",
+  "img": "/images/5e26a1a67ebf.webp",
+  "domain": "rehab-flow-neon.vercel.app",
+  "alt": "RehabFlow home care therapy platform"
+ },
+ {
+  "name": "ElderGuard Health",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Elder-care health product for family and clinical monitoring workflows.",
+  "url": "https://elder-guard-health-omega.vercel.app/",
+  "img": "/images/3f82de665b5d.webp",
+  "domain": "elder-guard-health-omega.vercel.app",
+  "alt": "ElderGuard Health platform"
+ },
+ {
+  "name": "VisionScope AI",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Clinical vision-AI product site for diagnostic imaging workflows.",
+  "url": "https://visionscope-dev.vercel.app/",
+  "img": "/images/f04b7b8e54ab.webp",
+  "domain": "visionscope-dev.vercel.app",
+  "alt": "VisionScope AI clinical imaging"
+ },
+ {
+  "name": "OpticScope AI",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Ophthalmic AI product for screening, imaging review, and clinic conversion.",
+  "url": "https://opticscopeai.vercel.app/",
+  "img": "/images/7e902af03a34.webp",
+  "domain": "opticscopeai.vercel.app",
+  "alt": "OpticScope AI ophthalmology product"
+ },
+ {
+  "name": "Optivana AI",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Vision-care AI brand site for clinical decision support and optics workflows.",
+  "url": "https://optivana-ai.vercel.app/",
+  "img": "/images/f0deec37d3f0.webp",
+  "domain": "optivana-ai.vercel.app",
+  "alt": "Optivana AI vision care product"
+ },
+ {
+  "name": "Lumina Care",
+  "cat": "health",
+  "catLabel": "Healthcare & MedTech",
+  "desc": "Nursing and residential care-home group site with enquiry and home-finder flows.",
+  "url": "https://plasnewyddgroup.vercel.app/",
+  "img": "/images/008371a18925.webp",
+  "domain": "plasnewyddgroup.vercel.app",
+  "alt": "Lumina Care management homepage"
+ },
+ {
+  "name": "Evolvo Construction",
+  "cat": "realestate",
+  "catLabel": "Real estate & industry",
+  "desc": "Construction estimating, material takeoffs, and design-engineering services site.",
+  "url": "https://evolvo-construction.vercel.app/",
+  "img": "/images/e74b46936329.webp",
+  "domain": "evolvo-construction.vercel.app",
+  "alt": "Evolvo construction estimating hero"
+ },
+ {
+  "name": "Realo Group",
+  "cat": "realestate",
+  "catLabel": "Real estate & industry",
+  "desc": "Dubai real-estate investment site covering sourcing through yield management.",
+  "url": "https://realo-group.vercel.app/",
+  "img": "/images/52d1cfb05911.webp",
+  "domain": "realo-group.vercel.app",
+  "alt": "Realo Group Dubai real estate"
+ },
+ {
+  "name": "Trittiko Block",
+  "cat": "realestate",
+  "catLabel": "Real estate & industry",
+  "desc": "Property / development brand site with project storytelling and enquiry paths.",
+  "url": "https://tirritikoblock.vercel.app/",
+  "img": "/images/4ecc3caff91f.webp",
+  "domain": "tirritikoblock.vercel.app",
+  "alt": "Trittiko Block development site"
+ },
+ {
+  "name": "GCCH Management",
+  "cat": "realestate",
+  "catLabel": "Real estate & industry",
+  "desc": "KYC, compliance, risk, and registry solutions for business due diligence.",
+  "url": "https://gcch-replica.vercel.app/",
+  "img": "/images/e48232e3e925.webp",
+  "domain": "gcch-replica.vercel.app",
+  "alt": "GCCH Management compliance homepage"
+ },
+ {
+  "name": "DP Golf Energy",
+  "cat": "realestate",
+  "catLabel": "Real estate & industry",
+  "desc": "Philippines golf-cart catalog for personal, commercial, and industrial use.",
+  "url": "https://dp-golf-energy.vercel.app/",
+  "img": "/images/7f82bec97c52.webp",
+  "domain": "dp-golf-energy.vercel.app",
+  "alt": "DP Golf Energy product catalog"
+ },
+ {
+  "name": "Montero Private",
+  "cat": "realestate",
+  "catLabel": "Real estate & industry",
+  "desc": "Dubai luxury travel concierge — jets, yachts, VIP events, and 24/7 booking.",
+  "url": "https://montero-private.vercel.app/",
+  "img": "/images/e957934f4eac.webp",
+  "domain": "montero-private.vercel.app",
+  "alt": "Montero Private luxury travel concierge"
+ },
+ {
+  "name": "Evolvo Development",
+  "cat": "brand",
+  "catLabel": "Brand & product sites",
+  "desc": "Evolvo product-studio site for SaaS, web apps, and launch-ready platforms.",
+  "url": "https://evolvo-development.vercel.app/",
+  "img": "/images/4e5a5864eb12.webp",
+  "domain": "evolvo-development.vercel.app",
+  "alt": "Evolvo SaaS product development"
+ },
+ {
+  "name": "ConsultPro",
+  "cat": "brand",
+  "catLabel": "Brand & product sites",
+  "desc": "Business coaching and management-consulting site with service and enquiry flows.",
+  "url": "https://consult-pro-one.vercel.app/",
+  "img": "/images/aaf33bd6cee9.webp",
+  "domain": "consult-pro-one.vercel.app",
+  "alt": "ConsultPro coaching and consulting"
+ },
+ {
+  "name": "Iconotic",
+  "cat": "brand",
+  "catLabel": "Brand & product sites",
+  "desc": "Curated SVG/PNG icon bundles with pay-once commercial licensing.",
+  "url": "https://iconotic.vercel.app/",
+  "img": "/images/c8fe3cb07b25.webp",
+  "domain": "iconotic.vercel.app",
+  "alt": "Iconotic icon bundle store"
+ },
+ {
+  "name": "Sheet Bundles",
+  "cat": "brand",
+  "catLabel": "Brand & product sites",
+  "desc": "Excel and Google Sheets template store for budgets, trading journals, and ops.",
+  "url": "https://sheet-doc.vercel.app/",
+  "img": "/images/c11190e3225a.webp",
+  "domain": "sheet-doc.vercel.app",
+  "alt": "Sheet Bundles spreadsheet templates"
+ },
+ {
+  "name": "Scandiportalen",
+  "cat": "brand",
+  "catLabel": "Brand & product sites",
+  "desc": "Nordic portal product with localized content and conversion-led information architecture.",
+  "url": "https://scandiportalen.com/",
+  "img": "/images/dbe5b0c313c0.webp",
+  "domain": "scandiportalen.com",
+  "alt": "Scandiportalen homepage"
+ },
+ {
+  "name": "Beam Panda",
+  "cat": "brand",
+  "catLabel": "Brand & product sites",
+  "desc": "AI image studio — text prompts to studio-quality visuals with credit-based usage.",
+  "url": "https://beam-panda.com/",
+  "img": "/images/4a0533c3773b.webp",
+  "domain": "beam-panda.com",
+  "alt": "Beam Panda AI image generation"
+ },
+ {
+  "name": "ROAMR",
+  "cat": "brand",
+  "catLabel": "Brand & product sites",
+  "desc": "eSIM product for travelers — instant plans, activation, and contract-free connectivity.",
+  "url": "https://theroamrs.com/",
+  "img": "/images/f18f2d5937fa.webp",
+  "domain": "theroamrs.com",
+  "alt": "ROAMR eSIM travel product"
+ }
+]

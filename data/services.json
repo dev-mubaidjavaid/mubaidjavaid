@@ -1,0 +1,104 @@
+[
+ {
+  "name": "Multi-tenant SaaS",
+  "tag": "SaaS · MVP to scale",
+  "img": "/images/4d4bfc3c8bda.webp",
+  "tint": "#E4EEFF",
+  "alt": "HSMS multi-tenant dashboard",
+  "who": "For founders launching a platform many customers will share — societies, clinics, agencies, marketplaces.",
+  "deliv": [
+   "Tenant isolation designed into every query",
+   "RBAC/ABAC permissions in one place",
+   "Admin + customer dashboards",
+   "Billing-ready data model"
+  ],
+  "process": "Discover roles → architect tenants & access → build in visible steps → launch checked.",
+  "link": "#/case/hsms",
+  "proof": "Proof: HSMS case study"
+ },
+ {
+  "name": "Fintech platforms",
+  "tag": "Fintech",
+  "img": "/images/b65e6e29a3ba.webp",
+  "tint": "#EFE9FD",
+  "alt": "Apex Platinum fintech platform (simulated demo data)",
+  "who": "For teams where correctness is the feature and “we’ll be careful” is not a strategy.",
+  "deliv": [
+   "Strictly typed money & account models",
+   "Dashboards rendered from the domain model",
+   "Invalid states impossible to ship",
+   "Next.js 16 · React 19 · TypeScript"
+  ],
+  "process": "Model the domain → make invalid states unrepresentable → build dashboards from the model.",
+  "link": "#/case/apex",
+  "proof": "Proof: Apex Platinum case study (simulated data, labelled)"
+ },
+ {
+  "name": "Healthcare systems",
+  "tag": "Healthcare",
+  "img": "/images/62a4d0806deb.webp",
+  "tint": "#DFF5F1",
+  "alt": "SurgiCore Pro surgical dashboard",
+  "who": "For clinics and hospitals scheduling scarce time — rooms, surgeons, patients — without collisions.",
+  "deliv": [
+   "Operating-room scheduling with conflict visibility",
+   "Clinical & billing dashboards",
+   "Public site + admin as one system",
+   "Calm, clear patient experience"
+  ],
+  "process": "Map rooms & time → type the scheduling rules → surface conflicts where they happen.",
+  "link": "#/case/surgicore",
+  "proof": "Proof: SurgiCore Pro & Vitalis Health"
+ },
+ {
+  "name": "POS & retail systems",
+  "tag": "Retail · Live proof",
+  "img": "/images/818db17d03d8.webp",
+  "tint": "#E1F6EA",
+  "alt": "QuikPOS checkout screen",
+  "who": "For shops where the queue cannot wait for the internet — counters, branches, franchises.",
+  "deliv": [
+   "Offline-first selling with sync on reconnect",
+   "Urdu/English with true RTL",
+   "FBR-compliant invoicing in the sale flow",
+   "Customers, Udhaar & reports"
+  ],
+  "process": "Study the counter → sell locally first, sync later → compliance inside the flow.",
+  "link": "#/case/quikpos",
+  "proof": "Proof: QuikPOS — live product"
+ },
+ {
+  "name": "E-commerce stores",
+  "tag": "E-commerce · Live proof",
+  "img": "/images/95715514a17d.webp",
+  "tint": "#FCE7F1",
+  "alt": "Naaz Wears live store checkout",
+  "who": "For brands whose catalogue changes daily and cannot afford stale stock or slow pages.",
+  "deliv": [
+   "Real-time catalogue & availability (Convex)",
+   "Fast Next.js storefront, calm checkout",
+   "Admin for products, categories, homepage",
+   "Orders & customer accounts"
+  ],
+  "process": "Real-time data underneath → fast storefront on top → admin the team can run.",
+  "link": "#/case/naaz",
+  "proof": "Proof: Naaz Wears — live store"
+ },
+ {
+  "name": "Dashboards, APIs & access",
+  "tag": "Dashboards · APIs",
+  "img": "/images/501650b8bb95.webp",
+  "tint": "#E2F2FC",
+  "alt": "Vitalis Health admin dashboard",
+  "who": "For products that outgrew their first version and need control without a rewrite.",
+  "deliv": [
+   "Clean REST APIs your team can extend",
+   "Auth & permission rules, audited once",
+   "Admin tools staff can actually operate",
+   "Architecture review before you scale"
+  ],
+  "process": "Audit access & data → fix the decision points → build the tools staff need.",
+  "link": "#/case/vitalis",
+  "proof": "Proof: Vitalis Health case study"
+ }
+]

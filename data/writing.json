@@ -1,0 +1,458 @@
+[
+ {
+  "title": "Freelance Next.js Developer in Pakistan — What Remote Buyers Should Check",
+  "cat": "Hiring",
+  "date": "Sep 15, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/freelance-nextjs-developer-pakistan",
+  "desc": "A practical guide for founders hiring a freelance Next.js developer in Pakistan — overlap hours, communication, portfolio proof, and red flags."
+ },
+ {
+  "title": "Hire a MERN / Full-Stack Developer in Multan",
+  "cat": "Hiring",
+  "date": "Sep 15, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/mern-developer-multan-hire",
+  "desc": "What “MERN developer Multan” should mean in 2026: Next.js-capable full-stack delivery, local context for PK ops, and remote collaboration habits."
+ },
+ {
+  "title": "Next.js vs React SPA for a Business Website",
+  "cat": "Architecture",
+  "date": "Sep 14, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/nextjs-vs-react-spa-business-website",
+  "desc": "A founder-friendly comparison: Next.js App Router vs a pure React SPA for business/marketing sites — SEO, speed, and maintenance."
+ },
+ {
+  "title": "Vercel vs VPS for a Next.js SaaS — How I Choose",
+  "cat": "Infrastructure",
+  "date": "Sep 14, 2026",
+  "read": "10",
+  "url": "https://mubaidjavaid.vercel.app/blog/vercel-vs-vps-for-nextjs-saas",
+  "desc": "A practical hosting decision guide for Next.js SaaS: when Vercel is enough, when you need a VPS/API host, and how to avoid premature devops."
+ },
+ {
+  "title": "Marketing Site vs Multi-Tenant SaaS MVP — Which Scope Are You Buying?",
+  "cat": "SaaS Delivery",
+  "date": "Sep 14, 2026",
+  "read": "10",
+  "url": "https://mubaidjavaid.vercel.app/blog/marketing-site-vs-multitenant-saas-mvp",
+  "desc": "A clear comparison of brochure sites vs multi-tenant product MVPs on Next.js — timelines, risk, and how to brief a developer honestly."
+ },
+ {
+  "title": "SaaS MVP Feature Checklist (Next.js) — Cut Scope Without Cutting Quality",
+  "cat": "SaaS Delivery",
+  "date": "Sep 13, 2026",
+  "read": "10",
+  "url": "https://mubaidjavaid.vercel.app/blog/saas-mvp-feature-checklist-nextjs",
+  "desc": "A ruthless SaaS MVP checklist for Next.js products: auth, one workflow, admin, observability, and what to postpone without lying to yourself."
+ },
+ {
+  "title": "Next.js Ecommerce for Pakistan — COD-First Storefront Notes",
+  "cat": "Ecommerce",
+  "date": "Sep 13, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/nextjs-ecommerce-pakistan-cod",
+  "desc": "How I approach Next.js storefronts for Pakistani fashion and retail when cash-on-delivery and phone confirmation dominate conversion."
+ },
+ {
+  "title": "Next.js App Router SEO Checklist I Use Before Launch",
+  "cat": "SEO & Launch",
+  "date": "Sep 13, 2026",
+  "read": "11",
+  "url": "https://mubaidjavaid.vercel.app/blog/nextjs-app-router-seo-launch-checklist",
+  "desc": "A practical pre-launch SEO checklist for Next.js App Router sites: one origin, titles, sitemap, robots, OG, and Core Web Vitals habits that survive production."
+ },
+ {
+  "title": "Fintech Website Redesign Checklist (No Fake ROI Claims)",
+  "cat": "Fintech Web",
+  "date": "Sep 12, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/fintech-website-redesign-checklist",
+  "desc": "A redesign checklist for fintech and markets marketing sites: information architecture, performance, CTA clarity, and claim discipline."
+ },
+ {
+  "title": "Healthcare Web App — Freelancer vs Software Company",
+  "cat": "Healthcare",
+  "date": "Sep 12, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/healthcare-web-app-freelancer-vs-company",
+  "desc": "How clinics and health startups should choose between a senior freelancer and a company for admin + public healthcare web apps."
+ },
+ {
+  "title": "How to Brief a Full-Stack Next.js Contractor (So Quotes Stay Honest)",
+  "cat": "Hiring",
+  "date": "Sep 12, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/how-to-brief-fullstack-nextjs-contractor",
+  "desc": "A founder-friendly briefing template for hiring a Next.js / MERN contractor — users, workflow, constraints, and proof you should ask for."
+ },
+ {
+  "title": "How Long to Build an Admin Dashboard in Next.js?",
+  "cat": "Delivery",
+  "date": "Sep 11, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/how-long-to-build-admin-dashboard-nextjs",
+  "desc": "Realistic timelines for Next.js admin dashboards: CRUD tables, role-aware ops tools, and reporting — what changes the calendar."
+ },
+ {
+  "title": "MongoDB Patterns for Multi-Tenant SaaS",
+  "cat": "SaaS Architecture",
+  "date": "Sep 11, 2026",
+  "read": "11",
+  "url": "https://mubaidjavaid.vercel.app/blog/mongodb-multi-tenant-saas-patterns",
+  "desc": "Practical MongoDB tenancy patterns for SaaS on Node/MERN — shared collections with tenantId, index strategy, and pitfalls that leak data."
+ },
+ {
+  "title": "Freelancer vs Agency for a SaaS MVP — When Each Wins",
+  "cat": "Hiring",
+  "date": "Sep 11, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/freelancer-vs-agency-for-saas-mvp",
+  "desc": "When a senior freelance full-stack engineer is enough for a SaaS MVP, when an agency is safer, and how to avoid paying for the wrong model."
+ },
+ {
+  "title": "Next.js Metadata, Open Graph & Twitter Cards — Setup That Works",
+  "cat": "SEO & Launch",
+  "date": "Sep 10, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/nextjs-metadata-open-graph-twitter-cards",
+  "desc": "How I configure Next.js App Router metadata for SEO and social shares: titles, descriptions, OG images, Twitter cards, and canonical URLs."
+ },
+ {
+  "title": "Next.js Contact Forms Without Spam Floods",
+  "cat": "Delivery",
+  "date": "Sep 10, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/nextjs-contact-form-spam-protection",
+  "desc": "Practical spam defenses for Next.js contact forms: schema validation, honeypots, rate limiting, and server-side delivery checks."
+ },
+ {
+  "title": "How I Ship a SaaS MVP on Next.js (Realistic Timeline)",
+  "cat": "SaaS Delivery",
+  "date": "Sep 10, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/ship-saas-mvp-nextjs-realistic-timeline",
+  "desc": "A practical timeline for a production-minded SaaS MVP on Next.js — scope cuts, staging from week one, and what I refuse to fake."
+ },
+ {
+  "title": "Case Study Pages That Help You Win Clients",
+  "cat": "Client Acquisition",
+  "date": "Sep 9, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/case-study-pages-that-convert-clients",
+  "desc": "How I structure portfolio case studies so founders can evaluate fit quickly: attribution, stack, tradeoffs, and a clear next step."
+ },
+ {
+  "title": "Node/Express APIs for SaaS — A Buyer’s Guide",
+  "cat": "SaaS Architecture",
+  "date": "Sep 9, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/node-express-api-for-saas-buyers-guide",
+  "desc": "Non-jargony guide for founders evaluating Node/Express (or Route Handler) APIs behind a SaaS: contracts, auth, idempotency, and ops."
+ },
+ {
+  "title": "SaaS Roles & RBAC on Next.js / MERN — Decide Early",
+  "cat": "SaaS Architecture",
+  "date": "Sep 9, 2026",
+  "read": "10",
+  "url": "https://mubaidjavaid.vercel.app/blog/saas-rbac-roles-nextjs-mern",
+  "desc": "How I design role-based access for multi-tenant SaaS on Next.js and Node — what to lock in week one, and what breaks if you wait."
+ },
+ {
+  "title": "What to Look for When Hiring a Next.js Developer",
+  "cat": "Hiring",
+  "date": "Sep 9, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/hiring-nextjs-developer-checklist",
+  "desc": "Signals that separate production Next.js engineers from template flippers — portfolio proof, App Router fluency, and honest scope talk."
+ },
+ {
+  "title": "When Hiring a Remote Developer in Pakistan Makes Sense",
+  "cat": "Remote Work",
+  "date": "Sep 8, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/when-to-hire-remote-developer-pakistan",
+  "desc": "A clear-eyed take on hiring remote engineers in Pakistan: strengths, collaboration habits, and when local/onshore is the better call."
+ },
+ {
+  "title": "From Agency Brief to Vercel Production",
+  "cat": "Delivery",
+  "date": "Sep 8, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/agency-brief-to-vercel-production",
+  "desc": "A delivery path for agency and product briefs: discovery notes, staging on Vercel, QA habits, and handover without drama."
+ },
+ {
+  "title": "Fintech Website Trust Without Fake Metrics",
+  "cat": "Fintech",
+  "date": "Sep 8, 2026",
+  "read": "7",
+  "url": "https://mubaidjavaid.vercel.app/blog/fintech-web-trust-signals-without-fake-metrics",
+  "desc": "How I approach fintech marketing and product surfaces: clarity, restraint, and technical hygiene — without invented ROI percentages."
+ },
+ {
+  "title": "Prop-Trading Marketing Sites: Performance Without Fake Claims",
+  "cat": "Fintech Web",
+  "date": "Sep 7, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/prop-trading-marketing-sites-performance",
+  "desc": "How I approach prop-firm and markets marketing sites: Core Web Vitals, clear CTAs, and copy posture that avoids fabricated returns or legal overclaim."
+ },
+ {
+  "title": "Healthcare Admin + Public Site in One Next.js Codebase",
+  "cat": "Healthcare",
+  "date": "Sep 7, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/healthcare-admin-public-nextjs",
+  "desc": "Patterns for shipping public healthcare marketing alongside authenticated operational modules — with clear role boundaries and honest Evolvo attribution where applicable."
+ },
+ {
+  "title": "Hiring a MERN Developer for SaaS — What “Good” Looks Like",
+  "cat": "Hiring",
+  "date": "Sep 6, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/hire-mern-developer-for-saas",
+  "desc": "What founders should evaluate when hiring a MERN / full-stack developer for SaaS: tenancy, ops UX, API discipline, and delivery habits."
+ },
+ {
+  "title": "COD Ecommerce Checkout Patterns for Pakistan",
+  "cat": "Ecommerce",
+  "date": "Sep 6, 2026",
+  "read": "7",
+  "url": "https://mubaidjavaid.vercel.app/blog/pakistan-cod-checkout-patterns",
+  "desc": "Practical notes on cash-on-delivery checkout flows for Pakistani D2C — based on fashion ecommerce delivery work, without inventing conversion rates."
+ },
+ {
+  "title": "What Actually Drives the Cost of a Next.js SaaS MVP",
+  "cat": "SaaS Delivery",
+  "date": "Sep 5, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/cost-drivers-saas-mvp-nextjs",
+  "desc": "An honest breakdown of SaaS MVP cost drivers on Next.js: scope, integrations, roles, content, and risk — without publishing rates I cannot honor."
+ },
+ {
+  "title": "Multi-Tenant POS Lessons (Udhaar / Khata Realities)",
+  "cat": "SaaS",
+  "date": "Sep 5, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/multitenant-pos-pakistan-udhaar",
+  "desc": "Tenancy, credit ledgers, and offline-tolerant flows — lessons from a multi-tenant POS SaaS case study without fabricated revenue claims."
+ },
+ {
+  "title": "Pakistan SME Web Apps — When to Custom-Build vs Buy",
+  "cat": "Pakistan Product",
+  "date": "Sep 4, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/pakistan-sme-web-app-when-to-custom-build",
+  "desc": "A practical frame for Pakistani SMEs deciding between SaaS templates and custom Next.js / MERN builds — with COD, Udhaar, and ops realities in mind."
+ },
+ {
+  "title": "Housing Society Software Modules That Actually Get Used",
+  "cat": "Operations Software",
+  "date": "Sep 4, 2026",
+  "read": "7",
+  "url": "https://mubaidjavaid.vercel.app/blog/housing-society-modules-that-get-used",
+  "desc": "Which housing-society modules earn their keep, drawn from the HSMS case study — with clear problem framing and no fake occupancy KPIs."
+ },
+ {
+  "title": "Working With a Remote Engineer in Pakistan",
+  "cat": "Remote Work",
+  "date": "Sep 3, 2026",
+  "read": "6",
+  "url": "https://mubaidjavaid.vercel.app/blog/remote-engineer-pakistan-timezone-git-staging",
+  "desc": "How I work with international founders and CTOs: async updates, overlapping hours when needed, staging URLs, and no vanity “24/7 always online” claims."
+ },
+ {
+  "title": "Lessons From Production Deliveries at Evolvo-Technologies",
+  "cat": "Delivery",
+  "date": "Sep 2, 2026",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/evolvo-production-delivery-lessons",
+  "desc": "What I learned shipping fintech and healthcare web surfaces in a production team environment — attribution-honest lessons for founders hiring full-stack help."
+ },
+ {
+  "title": "Fixing Slow Next.js LCP on Business Sites",
+  "cat": "Performance",
+  "date": "Sep 1, 2026",
+  "read": "10",
+  "url": "https://mubaidjavaid.vercel.app/blog/fix-slow-nextjs-lcp-for-business-sites",
+  "desc": "Practical LCP fixes for Next.js marketing and portfolio sites: hero images, fonts, third-party scripts, and why CSS background heroes fail audits."
+ },
+ {
+  "title": "Pragmatic REST API Design for Node.js Services",
+  "cat": "API Design",
+  "date": "Mar 12, 2026",
+  "read": "13",
+  "url": "https://mubaidjavaid.vercel.app/blog/pragmatic-rest-api-design-for-nodejs",
+  "desc": "Rules I follow when designing Express (or similar) APIs so clients stay predictable, errors debuggable, and future changes do not break mobile or web silently."
+ },
+ {
+  "title": "MongoDB Schema Patterns for Operational Web Apps",
+  "cat": "Database",
+  "date": "Mar 5, 2026",
+  "read": "12",
+  "url": "https://mubaidjavaid.vercel.app/blog/mongodb-schema-patterns-for-operational-apps",
+  "desc": "Practical modeling notes from MERN dashboards: tickets, inventory lines, audit trails, and reporting - without documents that grow forever."
+ },
+ {
+  "title": "Express Middleware Patterns That Scale",
+  "cat": "Node.js",
+  "date": "Feb 28, 2026",
+  "read": "10",
+  "url": "https://mubaidjavaid.vercel.app/blog/express-middleware-patterns-that-scale",
+  "desc": "How I order middleware, share request context, and centralize errors so new routes do not reinvent security checks."
+ },
+ {
+  "title": "SEO-Friendly Next.js Business Websites (Without Killing UX)",
+  "cat": "Next.js Performance",
+  "date": "Feb 18, 2026",
+  "read": "12",
+  "url": "https://mubaidjavaid.vercel.app/blog/seo-friendly-nextjs-business-websites-without-sacrificing-ux",
+  "desc": "How to build SEO-friendly Next.js business sites that stay fast: page intent, App Router metadata, LCP/CLS, and lean client JavaScript — without keyword stuffing."
+ },
+ {
+  "title": "JWT Access Tokens, Refresh Rotation, and Session Hybrids",
+  "cat": "Security",
+  "date": "Feb 14, 2026",
+  "read": "14",
+  "url": "https://mubaidjavaid.vercel.app/blog/jwt-access-refresh-and-session-hybrid-patterns",
+  "desc": "A grounded comparison: stateless JWT access tokens, refresh rotation, opaque server sessions, and when to combine patterns for SPAs and mobile."
+ },
+ {
+  "title": "TanStack Query with the Next.js App Router",
+  "cat": "React",
+  "date": "Feb 2, 2026",
+  "read": "11",
+  "url": "https://mubaidjavaid.vercel.app/blog/tanstack-query-with-nextjs-app-router",
+  "desc": "How I use React Query in App Router apps without fighting RSC - server components for initial data, client islands for live updates."
+ },
+ {
+  "title": "Next.js Server Actions vs Route Handlers",
+  "cat": "Next.js",
+  "date": "Jan 30, 2026",
+  "read": "10",
+  "url": "https://mubaidjavaid.vercel.app/blog/nextjs-server-actions-vs-route-handlers",
+  "desc": "When I reach for Server Actions, when I keep a Route Handler, and how I avoid coupling security-sensitive flows to the wrong abstraction."
+ },
+ {
+  "title": "Role-Based MERN Workflows — Lessons From Production Ops Tools",
+  "cat": "Full-Stack Systems",
+  "date": "Jan 22, 2026",
+  "read": "12",
+  "url": "https://mubaidjavaid.vercel.app/blog/lessons-from-role-based-inventory-support-workflow-app",
+  "desc": "What I learned shipping full-stack MERN tools where admins and operators see different screens — server-enforced permissions, explicit workflow states, and maintainable features for SaaS-style ops."
+ },
+ {
+  "title": "Next.js Environment Variables and Secrets in Production",
+  "cat": "Next.js",
+  "date": "Jan 18, 2026",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/nextjs-environment-variables-and-secrets",
+  "desc": "A checklist for App Router apps: what belongs in `NEXT_PUBLIC_`, what must never ship to the client, and how runtime config differs from build-time `process.env` inlining."
+ },
+ {
+  "title": "Docker Multi-Stage Images for Node.js APIs and Workers",
+  "cat": "DevOps",
+  "date": "Jan 8, 2026",
+  "read": "10",
+  "url": "https://mubaidjavaid.vercel.app/blog/docker-multi-stage-images-for-nodejs",
+  "desc": "How I structure multi-stage builds for Express services: install, build, prune devDependencies, and run as a non-root user."
+ },
+ {
+  "title": "Structured Logging for Node.js APIs",
+  "cat": "Observability",
+  "date": "Dec 20, 2025",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/structured-logging-for-nodejs-apis",
+  "desc": "Why printf-style logs break observability, and how Pino-style JSON logs make search and alerts possible without vendor lock-in first."
+ },
+ {
+  "title": "Production Observability for Next.js and Node.js",
+  "cat": "Architecture",
+  "date": "Dec 14, 2025",
+  "read": "13",
+  "url": "https://mubaidjavaid.vercel.app/blog/production-observability-for-nextjs-and-nodejs",
+  "desc": "A practical observability baseline for product teams: request IDs, structured logs, latency/error dashboards, and trace links that speed up root-cause analysis."
+ },
+ {
+  "title": "Rate Limiting for Public Node.js APIs",
+  "cat": "Security",
+  "date": "Dec 12, 2025",
+  "read": "8",
+  "url": "https://mubaidjavaid.vercel.app/blog/rate-limiting-for-public-nodejs-apis",
+  "desc": "Practical rate limiting for Express: per-IP defaults, per-user overrides, and moving counters to Redis when you scale past one instance."
+ },
+ {
+  "title": "Structuring MERN / React Admin Dashboards for Maintainability",
+  "cat": "React Architecture",
+  "date": "Dec 8, 2025",
+  "read": "11",
+  "url": "https://mubaidjavaid.vercel.app/blog/structuring-mern-dashboards-for-maintainability",
+  "desc": "How I structure Next.js/React admin dashboards in MERN codebases so filters, tables, and mutations evolve without 600-line screen components — for SaaS and ops tools."
+ },
+ {
+  "title": "HTTP Caching vs Redis Application Cache",
+  "cat": "Performance",
+  "date": "Dec 1, 2025",
+  "read": "11",
+  "url": "https://mubaidjavaid.vercel.app/blog/http-caching-and-redis-application-cache",
+  "desc": "Splitting browser/CDN cache headers from server-side Redis cache for hot reads. When `Cache-Control` is enough and when you need explicit invalidation."
+ },
+ {
+  "title": "Idempotency and Webhook Reliability for Payment Flows",
+  "cat": "Backend",
+  "date": "Nov 23, 2025",
+  "read": "12",
+  "url": "https://mubaidjavaid.vercel.app/blog/idempotency-and-webhook-reliability-for-payments",
+  "desc": "How to design payment APIs that survive retries and out-of-order webhooks: idempotency keys, event deduplication, and state transitions with auditability."
+ },
+ {
+  "title": "Turning On TypeScript Strictness in Existing Node Codebases",
+  "cat": "TypeScript",
+  "date": "Nov 18, 2025",
+  "read": "10",
+  "url": "https://mubaidjavaid.vercel.app/blog/typescript-strict-mode-in-existing-node-codebases",
+  "desc": "A migration path that does not freeze the repo for a month: enable compiler flags gradually, type boundaries first, and defer legacy internals."
+ },
+ {
+  "title": "Integration Testing Node.js APIs with Supertest",
+  "cat": "Testing",
+  "date": "Nov 2, 2025",
+  "read": "11",
+  "url": "https://mubaidjavaid.vercel.app/blog/integration-testing-nodejs-apis-with-supertest",
+  "desc": "How I structure Jest + Supertest suites for Express apps: test database, seeding, auth headers, and what not to mock if you want confidence."
+ },
+ {
+  "title": "A Practical GitHub Actions CI Pipeline for Next.js",
+  "cat": "DevOps",
+  "date": "Oct 22, 2025",
+  "read": "9",
+  "url": "https://mubaidjavaid.vercel.app/blog/github-actions-ci-pipeline-for-nextjs",
+  "desc": "Minimal workflows: cache dependencies, run eslint and tsc, run unit tests, build Next. When to add Playwright and how to keep secrets out of forks."
+ },
+ {
+  "title": "React Accessibility for Dashboards and Forms",
+  "cat": "Accessibility",
+  "date": "Oct 10, 2025",
+  "read": "10",
+  "url": "https://mubaidjavaid.vercel.app/blog/react-accessibility-for-dashboards-and-forms",
+  "desc": "Concrete patterns: associate labels, announce async errors, and make data tables navigable without breaking layout."
+ },
+ {
+  "title": "Mongoose Aggregation Pipelines for Reporting Views",
+  "cat": "Database",
+  "date": "Sep 28, 2025",
+  "read": "12",
+  "url": "https://mubaidjavaid.vercel.app/blog/mongoose-aggregation-for-reporting-views",
+  "desc": "Building admin metrics from MongoDB without dragging full collections into Node: index-friendly matches, controlled lookups, and export limits."
+ },
+ {
+  "title": "Deploying MERN Apps: Vercel, Render, and Railway",
+  "cat": "DevOps",
+  "date": "Sep 12, 2025",
+  "read": "11",
+  "url": "https://mubaidjavaid.vercel.app/blog/deploying-mern-apps-vercel-render-railway",
+  "desc": "Where I host the React/Next front, where the Express API fits, and how to avoid calling a sleeping free-tier DB from a serverless function."
+ }
+]

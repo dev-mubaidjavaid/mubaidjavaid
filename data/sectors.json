@@ -1,0 +1,80 @@
+{
+ "markets": {
+  "count": "8",
+  "unit": "live sites",
+  "title": "Markets & prop trading",
+  "desc": "Prop-firm and trading platforms where onboarding, challenges and funded accounts must convert without confusion.",
+  "builds": [
+   "Challenge & evaluation flows",
+   "Funded-account onboarding",
+   "Live prices & instruments",
+   "Agent portals"
+  ],
+  "filter": "markets"
+ },
+ "fintech": {
+  "count": "16",
+  "unit": "live sites",
+  "title": "Fintech & payments",
+  "desc": "Payment, lending and capital platforms — money rules modelled so invalid states cannot be represented.",
+  "builds": [
+   "Payments & checkout flows",
+   "Lending & loan journeys",
+   "Capital & academy platforms",
+   "Typed domain models"
+  ],
+  "filter": "fintech"
+ },
+ "health": {
+  "count": "16",
+  "unit": "live sites",
+  "title": "Healthcare & MedTech",
+  "desc": "Clinics, monitoring and care platforms where clarity is a safety feature, not a style choice.",
+  "builds": [
+   "Scheduling without collisions",
+   "Patient reminders & tracking",
+   "Clinical dashboards",
+   "Calm patient experience"
+  ],
+  "filter": "health"
+ },
+ "realestate": {
+  "count": "6",
+  "unit": "live sites",
+  "title": "Real estate & industry",
+  "desc": "Construction, property and industry sites that present serious work seriously — and load fast.",
+  "builds": [
+   "Property & project showcases",
+   "Construction company sites",
+   "Lead capture that works",
+   "Fast, clean marketing pages"
+  ],
+  "filter": "realestate"
+ },
+ "brand": {
+  "count": "7",
+  "unit": "live sites",
+  "title": "Brand & product sites",
+  "desc": "Brand, consulting and product sites built to convert visitors into conversations.",
+  "builds": [
+   "Brand & consulting sites",
+   "Product landing pages",
+   "Portals & document tools",
+   "Conversion-first structure"
+  ],
+  "filter": "brand"
+ },
+ "saas": {
+  "count": "6",
+  "unit": "case studies",
+  "title": "SaaS & platforms",
+  "desc": "Multi-tenant platforms architected end to end — tenants, roles and data modelled before screens.",
+  "builds": [
+   "Tenant isolation by construction",
+   "RBAC / ABAC access",
+   "Offline-first products",
+   "Admin + customer dashboards"
+  ],
+  "filter": "all"
+ }
+}

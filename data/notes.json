@@ -1,0 +1,83 @@
+[
+ {
+  "id": "multi-tenant-isolation",
+  "tag": "SaaS · Access",
+  "date": "From HSMS & QuikPOS",
+  "read": "4 min read",
+  "title": "Multi-tenant isolation is a data-access habit",
+  "lede": "Two of my platforms run many customers on one system. The lesson that survived both: isolation cannot depend on remembering a filter.",
+  "body": [
+   [
+    "The failure mode is quiet",
+    "In a multi-tenant product, the dangerous bug is not a crash — it is a query that forgets its tenant scope and returns another customer’s records. Nothing looks broken. The screen renders, the numbers look plausible, and trust is gone the moment anyone notices. <strong>HSMS</strong> (housing societies as tenants) and <strong>QuikPOS</strong> (many retail businesses on one till product) both live or die on this."
+   ],
+   [
+    "Scope by construction, not by vigilance",
+    "The fix is to make tenant scope part of how data is accessed, not a step each developer must remember. When every data path carries the tenant with it, forgetting becomes difficult instead of easy — safety turns into a property of the architecture. The same thinking applies to permissions: in HSMS, access is decided once in the API layer with RBAC for roles and ABAC for attributes (“which records are theirs?”), and screens merely reflect the answer."
+   ],
+   [
+    "What I check first",
+    "When I review a SaaS codebase, I look for three things: where tenant scope enters the data layer, where permission decisions are made, and whether a new module can join by declaring its policies instead of re-auditing the whole system. If those three answers are “in one place each”, the platform can grow. If they are “everywhere”, growth is a rescue mission waiting to happen."
+   ]
+  ],
+  "callout": "Isolation that depends on vigilance <span>will eventually fail.</span> Isolation built into data access does not have to remember anything.",
+  "link": [
+   "#/case/hsms",
+   "Read the HSMS case study"
+  ]
+ },
+ {
+  "id": "offline-first-pos",
+  "tag": "Retail · Offline-first",
+  "date": "From QuikPOS",
+  "read": "4 min read",
+  "title": "The till must sell when the internet does not",
+  "lede": "QuikPOS is live at retail counters where connections drop and queues do not wait. Offline-first was not a feature — it was the product.",
+  "body": [
+   [
+    "Design for the worst minute",
+    "At a counter, every second of latency is a customer watching. If a sale needs the network, a dropped connection stops the queue — and the shop goes back to the notebook. So QuikPOS completes sales locally first and syncs when the connection returns. The network is removed from the critical path entirely; it becomes a background concern, not a gatekeeper."
+   ],
+   [
+    "Bilingual means mirrored, not translated",
+    "Staff may work faster in Urdu than in English, so the interface works in both — with true right-to-left layout. That means the whole interface mirrors: reading order, flow, alignment. Translated labels pasted onto a left-to-right layout feel wrong in a way users feel immediately, even if they cannot name it."
+   ],
+   [
+    "Compliance inside the flow",
+    "FBR-compliant invoicing is part of the sale itself, not an export someone remembers at month-end. The pattern generalises: anything a business must do for every transaction belongs inside the transaction flow, where it cannot be forgotten. Udhaar balances, customers and reports follow the same rule — tracked per account, where the work happens."
+   ]
+  ],
+  "callout": "Offline-first is a promise: <span>the queue never waits</span> for your infrastructure.",
+  "link": [
+   "#/case/quikpos",
+   "Read the QuikPOS case study"
+  ]
+ },
+ {
+  "id": "lightweight-nextjs",
+  "tag": "Next.js · Performance",
+  "date": "From this portfolio",
+  "read": "3 min read",
+  "title": "Lightweight is a design decision, not a diet",
+  "lede": "This portfolio follows the same rule I bring to client platforms: premium feel comes from type, spacing and real screens — not payload.",
+  "body": [
+   [
+    "Where the weight usually hides",
+    "Portfolios get heavy through loaders, autoplay video, WebGL scenes and animation libraries — decoration that delays the content a founder or recruiter actually came for. The references I admire most share the opposite discipline: huge tight type, generous spacing, one accent, real product imagery, and motion that is smooth because it is simple."
+   ],
+   [
+    "The budget I build to",
+    "One font family. No loader, no video, no heavy libraries. Real screenshots compressed to WebP and lazy-loaded below the fold, with contained aspect ratios so nothing crops or jumps. Transitions in CSS — page view-transitions, staggered reveals, hover lift — with reduced-motion respected and content never hidden behind animation."
+   ],
+   [
+    "Why clients should care",
+    "The same budget thinking applies to a SaaS dashboard or a storefront: every kilobyte and every blocking script is paid for by a user on a real connection, often at the exact moment they are deciding whether to trust you. Lightweight is not the absence of ambition — it is ambition spent on clarity instead of decoration."
+   ]
+  ],
+  "callout": "Premium is <span>clarity at speed</span> — type, spacing and real work, carried lightly.",
+  "link": [
+   "#/services",
+   "See how I build"
+  ]
+ }
+]
